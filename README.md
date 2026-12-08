@@ -1,4 +1,4 @@
-# Hey, I'm Mamoon Khaliq 👋
+# Hey, I'm Mamoon Khaliq 
 
 ### Full Stack & AI Engineer | Building Intelligent Web Applications
 
@@ -8,14 +8,14 @@ I enjoy working across the full development stack, from crafting modern user int
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 💻 Focused on **Full Stack Development & AI Engineering**
-- ⚡ Building applications with **Next.js, React, Node.js and FastAPI**
-- 🤖 Exploring **RAG, LLMs, Embeddings and Semantic Search**
-- 🗄️ Working with relational and NoSQL databases
-- ☁️ Exploring AWS and cloud technologies
-- 🌱 Continuously learning, experimenting and building real-world projects
+-  Focused on **Full Stack Development & AI Engineering**
+-  Building applications with **Next.js, React, Node.js and FastAPI**
+-  Exploring **RAG, LLMs, Embeddings and Semantic Search**
+-  Working with relational and NoSQL databases
+-  Exploring AWS and cloud technologies
+-  Continuously learning, experimenting and building real-world projects
 
 ---
 
@@ -62,7 +62,7 @@ I enjoy working across the full development stack, from crafting modern user int
 
 ---
 
-## 🔥 Featured Projects
+##  Featured Projects
 
 ### 1. ExamForge — AI-Powered Learning Platform
 
@@ -92,7 +92,7 @@ A real-time communication application built with a full-stack JavaScript archite
 
 🔗 [View Repository](https://github.com/itzMK678/Chat)
 
-### ✈️ MK Travelling Agency
+###  MK Travelling Agency
 
 A travel agency website built to showcase travel packages and help visitors explore travel options. It features favourite and custom travel packages, a package collection, travel blogs, an image gallery, FAQs, and a contact section.
 
@@ -110,7 +110,7 @@ A travel agency website built to showcase travel packages and help visitors expl
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in Full Stack and AI Engineering.
 
